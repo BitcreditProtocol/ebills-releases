@@ -4,6 +4,14 @@ Downloads for **eBills**, the Bitcredit e-bill app. This repository holds only
 release files, checksums and the changelog; the app's source code is not
 published here.
 
+<p>
+  <img src="screenshots/01-issue-e-bill.png" width="160" alt="Issue an e-bill">
+  <img src="screenshots/02-accept-e-bill.png" width="160" alt="Accept an e-bill">
+  <img src="screenshots/03-endorse-e-bill.png" width="160" alt="Endorse an e-bill">
+  <img src="screenshots/04-minting.png" width="160" alt="Request to mint">
+  <img src="screenshots/05-redemption.png" width="160" alt="Redemption">
+</p>
+
 ## Download
 
 Get the newest version from

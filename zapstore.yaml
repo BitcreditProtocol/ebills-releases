@@ -12,6 +12,12 @@ description: |
   device; there is no account and no server-side recovery, so keep your
   seed phrase safe.
 website: https://bit.cr
+images:
+  - https://raw.githubusercontent.com/BitcreditProtocol/ebills-releases/main/screenshots/01-issue-e-bill.png
+  - https://raw.githubusercontent.com/BitcreditProtocol/ebills-releases/main/screenshots/02-accept-e-bill.png
+  - https://raw.githubusercontent.com/BitcreditProtocol/ebills-releases/main/screenshots/03-endorse-e-bill.png
+  - https://raw.githubusercontent.com/BitcreditProtocol/ebills-releases/main/screenshots/04-minting.png
+  - https://raw.githubusercontent.com/BitcreditProtocol/ebills-releases/main/screenshots/05-redemption.png
 tags: [bitcoin, finance]
 # everything comes from this file and the APK
 metadata_sources: []
