@@ -1,0 +1,17 @@
+# Zapstore listing of the eBills Android app. The release job publishes each
+# public release with `zsp publish` once SIGN_WITH is set in the
+# public-release environment. Name and icon come from the APK.
+repository: https://github.com/BitcreditProtocol/ebills-releases
+match: 'ebills-android\.apk$'
+summary: Issue, endorse and settle Bitcoin bills of exchange
+# TODO(store-listing): replace with the approved store description, as in
+# linux/packaging/org.bitcr.ebills.metainfo.xml
+description: |
+  eBills lets people and companies issue bills of exchange, endorse them,
+  sell them and get paid in Bitcoin. Your identity is a key pair on this
+  device; there is no account and no server-side recovery, so keep your
+  seed phrase safe.
+website: https://bit.cr
+tags: [bitcoin, finance]
+# everything comes from this file and the APK
+metadata_sources: []
