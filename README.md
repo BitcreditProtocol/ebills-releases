@@ -25,6 +25,8 @@ Get the newest version from
 | Windows portable | [`ebills-windows-x64.zip`](https://github.com/BitcreditProtocol/ebills-releases/releases/latest/download/ebills-windows-x64.zip) |
 | Linux (x64) | [`ebills-linux-x64.tar.gz`](https://github.com/BitcreditProtocol/ebills-releases/releases/latest/download/ebills-linux-x64.tar.gz) |
 
+On Android, you can also install eBills from [Zapstore](https://zapstore.dev/apps/org.bitcr.ebills).
+
 On macOS you can also install it with Homebrew:
 
     brew install --cask bitcreditprotocol/tap/ebills
